@@ -1,0 +1,30 @@
+{
+  "name": "internshipradar-india",
+  "version": "11.0.0",
+  "private": true,
+  "type": "module",
+  "description": "InternshipRadar India \u2014 internships by department for Indian students, matched to your department, education level and skills.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "fetch-data": "node scripts/fetch-listings.mjs",
+    "build-tester": "node scripts/build-tester.mjs"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^15.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}

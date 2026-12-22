@@ -1,0 +1,377 @@
+[
+ {
+  "platform": "greenhouse",
+  "slug": "groww",
+  "name": "Groww"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "highradius",
+  "name": "HighRadius"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "zenoti",
+  "name": "Zenoti"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "druva",
+  "name": "Druva"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "inmobi",
+  "name": "InMobi"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "glance",
+  "name": "Glance"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "observeai",
+  "name": "Observe.ai"
+ },
+ {
+  "platform": "lever",
+  "slug": "cred",
+  "name": "CRED"
+ },
+ {
+  "platform": "lever",
+  "slug": "meesho",
+  "name": "Meesho"
+ },
+ {
+  "platform": "lever",
+  "slug": "paytm",
+  "name": "Paytm"
+ },
+ {
+  "platform": "lever",
+  "slug": "mindtickle",
+  "name": "MindTickle"
+ },
+ {
+  "platform": "lever",
+  "slug": "zeta",
+  "name": "Zeta"
+ },
+ {
+  "platform": "lever",
+  "slug": "pocketfm",
+  "name": "Pocket FM"
+ },
+ {
+  "platform": "ashby",
+  "slug": "sarvam",
+  "name": "Sarvam AI"
+ },
+ {
+  "platform": "ashby",
+  "slug": "bolna",
+  "name": "Bolna"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "Swiggy",
+  "name": "Swiggy"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "Freshworks",
+  "name": "Freshworks"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "Unacademy",
+  "name": "Unacademy"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "NoBroker",
+  "name": "NoBroker"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "Upstox",
+  "name": "Upstox"
+ },
+ {
+  "platform": "ashby",
+  "slug": "atlan",
+  "name": "Atlan"
+ },
+ {
+  "platform": "ashby",
+  "slug": "bureau",
+  "name": "Bureau"
+ },
+ {
+  "platform": "ashby",
+  "slug": "coderabbit",
+  "name": "CodeRabbit"
+ },
+ {
+  "platform": "ashby",
+  "slug": "cynlr",
+  "name": "CynLr"
+ },
+ {
+  "platform": "ashby",
+  "slug": "ema",
+  "name": "Ema"
+ },
+ {
+  "platform": "ashby",
+  "slug": "gainsight",
+  "name": "Gainsight"
+ },
+ {
+  "platform": "ashby",
+  "slug": "interview-kickstart",
+  "name": "Interview Kickstart"
+ },
+ {
+  "platform": "ashby",
+  "slug": "pramaana-labs",
+  "name": "Pramaana Labs"
+ },
+ {
+  "platform": "ashby",
+  "slug": "wisdom-ai",
+  "name": "Wisdom AI"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "cloudsek",
+  "name": "CloudSEK"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "commerceiq",
+  "name": "CommerceIQ"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "contentstack",
+  "name": "Contentstack"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "enterpret",
+  "name": "Enterpret"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "entrupy",
+  "name": "Entrupy"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "hackerrank",
+  "name": "HackerRank"
+ },
+ {
+  "platform": "greenhouse",
+  "slug": "karya",
+  "name": "Karya"
+ },
+ {
+  "platform": "lever",
+  "slug": "dozee",
+  "name": "Dozee"
+ },
+ {
+  "platform": "lever",
+  "slug": "fampay",
+  "name": "FamPay"
+ },
+ {
+  "platform": "lever",
+  "slug": "fireworkhq",
+  "name": "Firework"
+ },
+ {
+  "platform": "lever",
+  "slug": "hevodata",
+  "name": "Hevo Data"
+ },
+ {
+  "platform": "lever",
+  "slug": "kenko",
+  "name": "Kenko"
+ },
+ {
+  "platform": "lever",
+  "slug": "paytmpayments",
+  "name": "Paytm Payments"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "abhibus",
+  "name": "AbhiBus"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "amberstudent",
+  "name": "Amber"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "brainwonders",
+  "name": "Brainwonders"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "cars24",
+  "name": "Cars24"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "crimsoninteractive1",
+  "name": "Crimson Interactive"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "freecharge",
+  "name": "Freecharge"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "gainsight",
+  "name": "Gainsight"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "gripinvest",
+  "name": "Grip Invest"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "hackerrank",
+  "name": "HackerRank"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "hoichoi",
+  "name": "Hoichoi"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "instahyre",
+  "name": "Instahyre"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "interviewbit",
+  "name": "InterviewBit"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "interviewkickstart",
+  "name": "Interview Kickstart"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "ixigo",
+  "name": "ixigo"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "koreai",
+  "name": "Kore.ai"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "lendingkart",
+  "name": "Lendingkart"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "lokal",
+  "name": "Lokal"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "loophealth",
+  "name": "Loop Health"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "mindtickle",
+  "name": "MindTickle"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "narayanahealth",
+  "name": "Narayana Health"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "newtonschool",
+  "name": "Newton School"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "phonepelimited",
+  "name": "PhonePe"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "turtlemint",
+  "name": "Turtlemint"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "vroutes",
+  "name": "VROUTES"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "weqtechnologies",
+  "name": "WEQ Technologies"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "whatfix",
+  "name": "Whatfix"
+ },
+ {
+  "platform": "smartrecruiters",
+  "slug": "zinghr",
+  "name": "ZingHR"
+ },
+ {
+  "platform": "workable",
+  "slug": "apna",
+  "name": "Apna"
+ },
+ {
+  "platform": "workable",
+  "slug": "lokal-app",
+  "name": "Lokal"
+ },
+ {
+  "platform": "workable",
+  "slug": "mitti-labs",
+  "name": "Mitti Labs"
+ },
+ {
+  "platform": "workable",
+  "slug": "prox-works",
+  "name": "Proximity Works"
+ },
+ {
+  "platform": "workable",
+  "slug": "richpanel-1",
+  "name": "Richpanel"
+ },
+ {
+  "platform": "workable",
+  "slug": "virallens",
+  "name": "ViralLens"
+ }
+]

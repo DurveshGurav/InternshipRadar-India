@@ -1,0 +1,43 @@
+name: Refresh listings data
+
+# Keeps the site constantly updated: every 6 hours, fetch all legal public
+# sources server-side and commit fresh data/listings.json. GitHub Pages then
+# serves the new data automatically (Pages source: main branch /docs).
+on:
+  schedule:
+    - cron: '17 */6 * * *' # every 6 hours
+  workflow_dispatch: {}    # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch listings from all sources
+        env:
+          # Optional free Adzuna India keys (developer.adzuna.com).
+          # Add as repo secrets to unlock the biggest India aggregator feed.
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: node scripts/fetch-listings.mjs
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/listings.json docs/data/listings.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "data: refresh listings $(date -u +%FT%TZ)"
+            git push
+          fi
